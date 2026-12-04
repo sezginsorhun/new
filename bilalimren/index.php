@@ -33,20 +33,29 @@ require __DIR__ . '/inc/header.php';
     <?php endforeach; ?>
   </section>
 <?php else: ?>
-  <section class="index-list">
-    <div class="index-row index-head" aria-hidden="true">
-      <span>N°</span><span>Titre</span><span>Lieu</span><span>Contexte</span><span>Année</span>
+  <section class="index" data-index>
+    <div class="index-list">
+      <div class="index-row index-head" aria-hidden="true">
+        <span class="num">N°</span><span class="title">Titre</span><span class="place">Lieu</span><span class="year">Année</span>
+      </div>
+      <?php foreach ($projects as $i => $p): $cov = $p['cover'] ?? ($p['images'][0]['file'] ?? ''); ?>
+      <a class="index-row<?= $i === 0 ? ' is-active' : '' ?>" href="<?= e(project_url($p)) ?>" data-i="<?= $i ?>">
+        <span class="num"><?= str_pad((string)($i + 1), 2, '0', STR_PAD_LEFT) ?></span>
+        <span class="title"><?= e($p['title']) ?><?php if (!empty($p['context'])): ?><small><?= e($p['context']) ?></small><?php endif; ?></span>
+        <span class="place"><?= e($p['place'] ?? '') ?></span>
+        <span class="year"><?= e($p['year'] ?? '') ?></span>
+        <span class="row-thumb"><?= img_tag($cov, '') ?></span>
+      </a>
+      <?php endforeach; ?>
     </div>
-    <?php foreach ($projects as $i => $p): $cov = $p['cover'] ?? ($p['images'][0]['file'] ?? ''); ?>
-    <a class="index-row" href="<?= e(project_url($p)) ?>" data-preview="<?= e(img_url($cov)) ?>">
-      <span class="num"><?= str_pad((string)($i + 1), 2, '0', STR_PAD_LEFT) ?></span>
-      <span class="title"><?= e($p['title']) ?></span>
-      <span class="place"><?= e($p['place'] ?? '') ?></span>
-      <span class="context"><?= e($p['context'] ?? '') ?></span>
-      <span class="year"><?= e($p['year'] ?? '') ?></span>
-    </a>
-    <?php endforeach; ?>
-    <img class="index-preview" alt="" aria-hidden="true">
+    <aside class="index-preview" aria-hidden="true">
+      <div class="ip-frame">
+        <?php foreach ($projects as $i => $p): $cov = $p['cover'] ?? ($p['images'][0]['file'] ?? ''); if (!$cov) continue; ?>
+        <img class="ip-img<?= $i === 0 ? ' is-active' : '' ?>" data-i="<?= $i ?>" src="<?= e(img_url($cov)) ?>" alt="" <?= $i > 0 ? 'loading="lazy" ' : '' ?>decoding="async">
+        <?php endforeach; ?>
+      </div>
+      <p class="ip-cap"><span class="ip-count"><?= count($projects) ? '01' : '' ?></span> / <?= str_pad((string)count($projects), 2, '0', STR_PAD_LEFT) ?></p>
+    </aside>
   </section>
 <?php endif; ?>
 <?php require __DIR__ . '/inc/footer.php';

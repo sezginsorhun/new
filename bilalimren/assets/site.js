@@ -9,24 +9,34 @@
         if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
       });
     }, { rootMargin: '0px 0px -8% 0px' });
-    document.querySelectorAll('.work-item, .g-item, .index-row:not(.index-head)').forEach(function (el) {
+    document.querySelectorAll('.work-item, .g-item').forEach(function (el) {
       el.classList.add('reveal'); io.observe(el);
     });
   }
 
-  // Index : aperçu de l'image qui suit le curseur
-  var preview = document.querySelector('.index-preview');
-  if (preview) {
-    document.querySelectorAll('.index-row[data-preview]').forEach(function (row) {
-      row.addEventListener('mouseenter', function () {
-        if (!row.dataset.preview) return;
-        preview.src = row.dataset.preview; preview.classList.add('on');
+  // Index : grande image fixe à droite, change au survol
+  var idx = document.querySelector('[data-index]');
+  if (idx) {
+    var list = idx.querySelector('.index-list');
+    var rows = idx.querySelectorAll('.index-row[data-i]');
+    var imgs = idx.querySelectorAll('.ip-img');
+    var count = idx.querySelector('.ip-count');
+    var activate = function (i) {
+      rows.forEach(function (r) { r.classList.toggle('is-active', r.dataset.i === i); });
+      imgs.forEach(function (im) {
+        var on = im.dataset.i === i;
+        if (on) im.loading = 'eager';
+        im.classList.toggle('is-active', on);
       });
-      row.addEventListener('mouseleave', function () { preview.classList.remove('on'); });
+      if (count) count.textContent = String(parseInt(i, 10) + 1).padStart(2, '0');
+    };
+    rows.forEach(function (r) {
+      r.addEventListener('mouseenter', function () { list.classList.add('is-hovering'); activate(r.dataset.i); });
+      r.addEventListener('focus', function () { activate(r.dataset.i); });
     });
-    document.addEventListener('mousemove', function (e) {
-      preview.style.left = e.clientX + 'px'; preview.style.top = e.clientY + 'px';
-    });
+    list.addEventListener('mouseleave', function () { list.classList.remove('is-hovering'); });
+    // Précharger les images après le premier affichage
+    window.addEventListener('load', function () { imgs.forEach(function (im) { im.loading = 'eager'; }); });
   }
 
   // Vidéo : chargée seulement au clic (pas de cookies YouTube avant)

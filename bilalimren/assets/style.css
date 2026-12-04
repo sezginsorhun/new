@@ -53,16 +53,24 @@ main { padding: 0 var(--pad); min-height: 70vh; }
 .work-item:hover .title { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 
 /* Index */
-.index-list { position: relative; padding: clamp(30px, 6vw, 90px) 0 clamp(60px, 10vw, 160px); }
-.index-row { position: relative; z-index: 2; display: grid; grid-template-columns: 3em minmax(0, 3fr) minmax(0, 2fr) minmax(0, 3fr) 6em; gap: var(--gap); padding: 12px 0; border-top: 1px solid var(--line); }
-.index-row:last-of-type { border-bottom: 1px solid var(--line); }
-.index-head { color: var(--muted); border-top: 0; font-size: 12px; }
-.index-row .year { text-align: right; }
-.index-row .place, .index-row .context { color: var(--muted); }
-.index-row:hover { color: var(--fg); }
-.index-row:hover .title { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
-.index-preview { position: fixed; z-index: 1; width: min(30vw, 420px); pointer-events: none; opacity: 0; transition: opacity .25s; transform: translate(-50%, -50%); top: 0; left: 0; }
-.index-preview.on { opacity: 1; }
+.index { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(24px, 4vw, 72px); padding: clamp(30px, 6vw, 90px) 0 clamp(60px, 10vw, 160px); align-items: start; }
+.index-row { display: grid; grid-template-columns: 36px minmax(0, 1fr) minmax(0, .62fr) 104px; gap: var(--gap); align-items: baseline; padding: 14px 0; border-top: 1px solid var(--line); transition: opacity .35s ease, color .35s ease; }
+.index-list .index-row:last-child { border-bottom: 1px solid var(--line); }
+.index-head { color: var(--muted); font-size: 12px; padding-bottom: 10px; border-top: 0; }
+.index-row .year { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.index-row .num { font-variant-numeric: tabular-nums; }
+.index-row .place { color: var(--muted); }
+.index-row .title small { display: block; color: var(--muted); font-size: 12px; margin-top: 3px; max-height: 0; opacity: 0; overflow: hidden; transition: max-height .4s ease, opacity .4s ease; }
+.index-row:hover, .index-row:focus-visible { color: var(--fg); }
+.index-row.is-active .title small { max-height: 3em; opacity: 1; }
+.index-list.is-hovering .index-row:not(.is-active):not(.index-head) { opacity: .28; }
+.index-row .row-thumb { display: none; }
+
+.index-preview { position: sticky; top: 84px; }
+.ip-frame { position: relative; height: min(68vh, 760px); }
+.ip-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: left top; opacity: 0; transform: scale(1.015); transition: opacity .55s ease, transform .9s cubic-bezier(.2,.7,.2,1); }
+.ip-img.is-active { opacity: 1; transform: none; }
+.ip-cap { margin: 12px 0 0; color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
 
 /* Projet */
 .project-head { display: grid; grid-template-columns: repeat(12, 1fr); gap: var(--gap); padding: clamp(30px, 6vw, 90px) 0 clamp(40px, 6vw, 90px); }
@@ -143,10 +151,18 @@ body.lb-open { overflow: hidden; }
   .hero-meta .intro, .hero-meta .caption { grid-column: 1; text-align: left; }
   .work-grid { grid-template-columns: 1fr; gap: 48px; }
   .work-item:nth-child(n) { grid-column: 1; margin-top: 0; }
-  .index-row { grid-template-columns: 2.4em 1fr auto; }
-  .index-row .place, .index-row .context { display: none; }
-  .index-head span:nth-child(3), .index-head span:nth-child(4) { display: none; }
-  .index-preview { display: none; }
+  .index { grid-template-columns: 1fr; }
+  .index-preview, .index-head { display: none; }
+  .index-row { grid-template-columns: 76px minmax(0, 1fr) auto; grid-template-areas: "thumb title year" "thumb place place"; grid-template-rows: auto 1fr; row-gap: 2px; align-items: start; padding: 12px 0; }
+  .index-list .index-row:first-of-type { border-top: 1px solid var(--line); }
+  .index-row .num { display: none; }
+  .index-row .row-thumb { display: block; grid-area: thumb; }
+  .index-row .row-thumb img { width: 76px; height: 56px; object-fit: cover; }
+  .index-row .title { grid-area: title; }
+  .index-row .year { grid-area: year; }
+  .index-row .place { grid-area: place; font-size: 12px; }
+  .index-row .title small { display: none; }
+  .index-list.is-hovering .index-row:not(.is-active) { opacity: 1; }
   .project-head, .info { grid-template-columns: 1fr; gap: 28px; }
   .project-title, .project-text, .info-img, .info-body { grid-column: 1; }
   .info-img img { position: static; }
