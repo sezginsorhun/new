@@ -1,0 +1,348 @@
+{
+    "site": {
+        "title": "Bilal Imren",
+        "tagline": "Artiste-photographe",
+        "lang": "fr",
+        "intro": "Ma pratique photographique part de la mémoire des lieux et des personnes qui les traversent.",
+        "hero_image": "accueil-cote-atlantique.jpg",
+        "hero_caption": "Côte atlantique",
+        "meta_description": "Bilal Imren, artiste-photographe basé à Lille. Mémoire des lieux, architecture, paysage et time-lapse — entre la France et la Turquie.",
+        "email": "bilalimrenmail@gmail.com",
+        "instagram": "bilalimren",
+        "location": "Lille, France\nFrance — Turquie",
+        "location_label": "Basé à",
+        "nav_work": "Travaux",
+        "nav_index": "Index",
+        "nav_info": "Info"
+    },
+    "info": {
+        "heading": "Bilal Imren",
+        "portrait": "info-fenetre.jpg",
+        "portrait_caption": "",
+        "bio": "Ma pratique photographique part de la mémoire des lieux et des personnes qui les traversent. J'ai photographié l'intimité de parcours migratoires, l'empreinte du temps dans l'architecture, un paysage isolé : chaque fois, je cherche à rendre visible l'atmosphère d'un espace. Ce travail rejoint ma propre histoire de déplacement et d'appartenance.\nLa lumière est au centre de mon travail. Elle montre le temps qui passe et transforme un lieu ; mes time-lapse prolongent directement cette recherche.\n\nJe m'intéresse à la tension entre présence humaine, architecture et environnement naturel. Mes séries, construites sur le terrain, vont d'Antalya à Istanbul, de Nusfjord au Portugal.\n\nJ'associe photographie fixe et image en mouvement. La recherche documentaire y rencontre l'esthétique du paysage.",
+        "sections": [
+            {
+                "title": "Expositions",
+                "body": "2024 | « Un Jardin Polyphonique », exposition collective — Tokatliyan Han, Istanbul\n2022 | « Alexandre Vallaury : Istanbul en héritage » — Institut français de Turquie, Istanbul\n2021 | BASE 2021, exposition des artistes récemment diplômés — Tophane-i Amire, Istanbul"
+            },
+            {
+                "title": "Publications & collections",
+                "body": "2026 | Nusfjord & Lofoten — publié dans Yuzu Magazine\n2023 | Collection permanente du Consulat général de France à Istanbul\n2022 | « Alexandre Vallaury : Istanbul en héritage », ouvrage monographique — Institut français de Turquie"
+            }
+        ]
+    },
+    "projects": [
+        {
+            "id": "p1",
+            "slug": "from-inside",
+            "title": "From Inside",
+            "year": "2020",
+            "place": "Antalya, Turquie",
+            "context": "Sélection BASE 2021",
+            "summary": "Les populations déplacées par les conflits comptent parmi les plus touchées par les inégalités sociales. Leur parcours commence par la fuite et le passage des frontières ; il se poursuit souvent dans la marginalité, au sein des sociétés d'accueil. Avec un regard intime et immersif, ce projet montre le quotidien et les conditions de vie d'un groupe de travailleurs migrants collecteurs de déchets à Antalya.\n\nRéalisé comme projet de fin d'études, il a été sélectionné pour BASE 2021, exposition collective annuelle des artistes récemment diplômés de Turquie (Tophane-i Amire, Istanbul, 29 septembre – 3 octobre 2021).",
+            "cover": "from-inside-01.jpg",
+            "video": "",
+            "video_title": "",
+            "video_poster": "",
+            "visible": true,
+            "images": [
+                {
+                    "file": "from-inside-01.jpg",
+                    "caption": "",
+                    "size": "full"
+                },
+                {
+                    "file": "from-inside-02.jpg",
+                    "caption": "",
+                    "size": "full"
+                },
+                {
+                    "file": "from-inside-03.jpg",
+                    "caption": "",
+                    "size": "half"
+                },
+                {
+                    "file": "from-inside-04.jpg",
+                    "caption": "",
+                    "size": "half"
+                },
+                {
+                    "file": "from-inside-05.jpg",
+                    "caption": "",
+                    "size": "half"
+                },
+                {
+                    "file": "from-inside-06.jpg",
+                    "caption": "",
+                    "size": "half"
+                }
+            ]
+        },
+        {
+            "id": "p2",
+            "slug": "alexandre-vallaury-istanbul-en-heritage",
+            "title": "Alexandre Vallaury : Istanbul en héritage",
+            "year": "2022",
+            "place": "Istanbul, Turquie",
+            "context": "Institut français de Turquie & Consulat général de France à Istanbul",
+            "summary": "Architecte majeur du tournant du XXe siècle, Alexandre Vallaury a façonné le visage cosmopolite d'Istanbul en signant certains de ses édifices les plus emblématiques. De la Banque impériale ottomane au Grand Orphelinat en bois de Prinkipo, cette série explore son héritage par le jeu des lignes architecturales, de la matière et du clair-obscur.\n\nDéveloppé avec l'Institut français de Turquie, ce projet a donné lieu à une exposition dédiée et à un ouvrage monographique. La série a été acquise par le Consulat général de France à Istanbul / l'Institut français de Turquie pour sa collection permanente.",
+            "cover": "vallaury-02.jpg",
+            "video": "https://www.youtube.com/watch?v=CDStrmpu6_Q",
+            "video_title": "SALT Galata (ancienne Banque impériale ottomane) — Time-lapse « Révélation de la lumière »",
+            "video_poster": "vallaury-01.jpg",
+            "visible": true,
+            "images": [
+                {
+                    "file": "vallaury-01.jpg",
+                    "caption": "",
+                    "size": "full"
+                },
+                {
+                    "file": "vallaury-02.jpg",
+                    "caption": "",
+                    "size": "half"
+                },
+                {
+                    "file": "vallaury-03.jpg",
+                    "caption": "",
+                    "size": "half"
+                },
+                {
+                    "file": "vallaury-04.jpg",
+                    "caption": "",
+                    "size": "half"
+                },
+                {
+                    "file": "vallaury-05.jpg",
+                    "caption": "",
+                    "size": "half"
+                },
+                {
+                    "file": "vallaury-06.jpg",
+                    "caption": "",
+                    "size": "half"
+                },
+                {
+                    "file": "vallaury-07.jpg",
+                    "caption": "",
+                    "size": "half"
+                }
+            ]
+        },
+        {
+            "id": "p3",
+            "slug": "un-jardin-polyphonique",
+            "title": "Un Jardin Polyphonique : Sur les traces d'Alexandre Vallaury",
+            "year": "2024",
+            "place": "Tokatliyan Han, Istanbul, Turquie",
+            "context": "Exposition collective & œuvre vidéo en time-lapse",
+            "summary": "Dans la continuité de mes recherches sur l'héritage d'Alexandre Vallaury, cette œuvre vidéo plonge dans la mémoire en ruine du Tokatliyan Han, édifice emblématique construit par l'architecte en 1897. Elle a été présentée dans l'exposition « Un Jardin Polyphonique », au cinquième étage du han, un étage abandonné depuis un quart de siècle.\n\nL'installation est le fruit de trois mois de présence quotidienne. Le time-lapse suit le déplacement silencieux de la lumière à travers la poussière et les cloisons délabrées. Il documente une architecture, et montre aussi comment la matière garde la trace de ceux qui ont disparu.",
+            "cover": "jardin-polyphonique-05.jpg",
+            "video": "https://www.youtube.com/watch?v=P6GFIJOTCcA",
+            "video_title": "Tokatliyan Han — Time-lapse « Révélation de la lumière II »",
+            "video_poster": "jardin-polyphonique-09.jpg",
+            "visible": true,
+            "images": [
+                {
+                    "file": "jardin-polyphonique-01.jpg",
+                    "caption": "",
+                    "size": "third"
+                },
+                {
+                    "file": "jardin-polyphonique-02.jpg",
+                    "caption": "",
+                    "size": "third"
+                },
+                {
+                    "file": "jardin-polyphonique-03.jpg",
+                    "caption": "",
+                    "size": "third"
+                },
+                {
+                    "file": "jardin-polyphonique-04.jpg",
+                    "caption": "",
+                    "size": "third"
+                },
+                {
+                    "file": "jardin-polyphonique-05.jpg",
+                    "caption": "",
+                    "size": "third"
+                },
+                {
+                    "file": "jardin-polyphonique-06.jpg",
+                    "caption": "",
+                    "size": "third"
+                },
+                {
+                    "file": "jardin-polyphonique-07.jpg",
+                    "caption": "",
+                    "size": "third"
+                },
+                {
+                    "file": "jardin-polyphonique-08.jpg",
+                    "caption": "",
+                    "size": "third"
+                },
+                {
+                    "file": "jardin-polyphonique-09.jpg",
+                    "caption": "",
+                    "size": "third"
+                }
+            ]
+        },
+        {
+            "id": "p4",
+            "slug": "praia-do-canal",
+            "title": "Praia do Canal",
+            "year": "2025",
+            "place": "Aljezur, Portugal",
+            "context": "Série exploratoire & architecture contemporaine",
+            "summary": "Réalisée sur la côte sauvage d'Aljezur, cette série met en regard l'architecture contemporaine et le paysage brut de l'Atlantique. Lignes épurées, teintes de terre, volumes simples : les images regardent comment des formes construites s'inscrivent dans un site naturel. Sous la lumière du Portugal, parfois voilée de brume, la texture des matériaux apparaît et la limite entre intérieur, structure et horizon devient floue.",
+            "cover": "praia-do-canal-01.jpg",
+            "video": "",
+            "video_title": "",
+            "video_poster": "",
+            "visible": true,
+            "images": [
+                {
+                    "file": "praia-do-canal-01.jpg",
+                    "caption": "",
+                    "size": "full"
+                },
+                {
+                    "file": "praia-do-canal-02.jpg",
+                    "caption": "",
+                    "size": "quarter"
+                },
+                {
+                    "file": "praia-do-canal-03.jpg",
+                    "caption": "",
+                    "size": "quarter"
+                },
+                {
+                    "file": "praia-do-canal-04.jpg",
+                    "caption": "",
+                    "size": "quarter"
+                },
+                {
+                    "file": "praia-do-canal-05.jpg",
+                    "caption": "",
+                    "size": "quarter"
+                }
+            ]
+        },
+        {
+            "id": "p5",
+            "slug": "siege-edp-lisbonne",
+            "title": "Siège d'EDP — Lisbonne",
+            "year": "2025",
+            "place": "Lisbonne, Portugal",
+            "context": "Architecture : Herzog & de Meuron",
+            "summary": "Conçu par l'agence Herzog & de Meuron dans le quartier historique de Cais do Sodré, le siège de la compagnie d'électricité EDP symbolise la transformation de Lisbonne et son retour vers le Tage. Cette série suit les volumes minéraux et les failles de ce bâtiment monumental, et regarde comment l'architecture contemporaine change la lumière et la mémoire urbaine de la ville. Matière, échelle humaine et horizon lisboète s'y rencontrent.",
+            "cover": "edp-lisbonne-01.jpg",
+            "video": "",
+            "video_title": "",
+            "video_poster": "",
+            "visible": true,
+            "images": [
+                {
+                    "file": "edp-lisbonne-01.jpg",
+                    "caption": "",
+                    "size": "full"
+                },
+                {
+                    "file": "edp-lisbonne-02.jpg",
+                    "caption": "",
+                    "size": "third"
+                },
+                {
+                    "file": "edp-lisbonne-03.jpg",
+                    "caption": "",
+                    "size": "third"
+                },
+                {
+                    "file": "edp-lisbonne-04.jpg",
+                    "caption": "",
+                    "size": "third"
+                }
+            ]
+        },
+        {
+            "id": "p6",
+            "slug": "nusfjord-lofoten",
+            "title": "Nusfjord & Lofoten",
+            "year": "2026",
+            "place": "Îles Lofoten, Norvège",
+            "context": "Série exploratoire & publiée dans Yuzu Magazine",
+            "summary": "Ancré au cœur des îles Lofoten, le village historique de Nusfjord constitue l'un des ensembles les plus préservés de l'architecture maritime arctique. Aujourd'hui reconverti en site d'accueil tout en préservant son tracé patrimonial, ce lieu sert de point de départ à une recherche visuelle sur l'isolement du Nord. Entre les falaises escarpées des fjords et la mémoire des pêcheurs, les images interrogent la persistance des structures en bois face à l'immensité de la nature et le rapport contemporain aux espaces préservés.",
+            "cover": "nusfjord-lofoten-01.jpg",
+            "video": "",
+            "video_title": "",
+            "video_poster": "",
+            "visible": true,
+            "images": [
+                {
+                    "file": "nusfjord-lofoten-01.jpg",
+                    "caption": "",
+                    "size": "half"
+                },
+                {
+                    "file": "nusfjord-lofoten-02.jpg",
+                    "caption": "",
+                    "size": "half"
+                },
+                {
+                    "file": "nusfjord-lofoten-03.jpg",
+                    "caption": "",
+                    "size": "quarter"
+                },
+                {
+                    "file": "nusfjord-lofoten-04.jpg",
+                    "caption": "",
+                    "size": "quarter"
+                }
+            ]
+        },
+        {
+            "id": "p7",
+            "slug": "vues-exposition-publications",
+            "title": "Vues d'exposition & publications",
+            "year": "2022 — 2024",
+            "place": "Istanbul, Turquie",
+            "context": "Installations, acquisitions institutionnelles & éditions",
+            "summary": "",
+            "cover": "expositions-03.jpg",
+            "video": "",
+            "video_title": "",
+            "video_poster": "",
+            "visible": true,
+            "images": [
+                {
+                    "file": "expositions-01.jpg",
+                    "caption": "Édition monographique (2022) — Ouvrage publié à l'occasion des Journées européennes du patrimoine, en partenariat avec l'Institut français de Turquie et le Consulat général de France à Istanbul.",
+                    "size": "half"
+                },
+                {
+                    "file": "expositions-02.jpg",
+                    "caption": "Édition monographique (2022) — pages intérieures.",
+                    "size": "half"
+                },
+                {
+                    "file": "expositions-03.jpg",
+                    "caption": "Acquisition & collection permanente (2023) — Série photographique intégrée à la collection permanente du Consulat général de France à Istanbul.",
+                    "size": "half"
+                },
+                {
+                    "file": "expositions-04.jpg",
+                    "caption": "Affiche de l'exposition (2024) — Exposition collective « Un Jardin Polyphonique », 5e étage du Tokatliyan Han, Istanbul.",
+                    "size": "half"
+                },
+                {
+                    "file": "expositions-05.jpg",
+                    "caption": "Vue d'installation vidéo (2024) — Projection du time-lapse « Révélation de la lumière II », présentée in situ au Tokatliyan Han.",
+                    "size": "full"
+                }
+            ]
+        }
+    ]
+}

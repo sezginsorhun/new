@@ -1,0 +1,49 @@
+# Bilal Imren — Hostinger (Apache / LiteSpeed)
+Options -Indexes -MultiViews
+DirectoryIndex index.php
+ErrorDocument 404 /404.php
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# HTTPS'e yönlendir
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+# www olmadan kullan
+RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]
+
+# Hassas klasörler dışarıdan okunamaz
+RewriteRule ^(data|inc)(/|$) - [F,L]
+
+# Güzel adresler
+RewriteRule ^work/([A-Za-z0-9_-]+)/?$ project.php?slug=$1 [L,QSA]
+RewriteRule ^index/?$ index.php?view=index [L,QSA]
+RewriteRule ^info/?$ info.php [L,QSA]
+</IfModule>
+
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+</IfModule>
+
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType image/jpeg "access plus 1 year"
+ExpiresByType image/png "access plus 1 year"
+ExpiresByType image/webp "access plus 1 year"
+ExpiresByType text/css "access plus 1 month"
+ExpiresByType application/javascript "access plus 1 month"
+</IfModule>
+
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml
+</IfModule>
+
+<IfModule mod_authz_core.c>
+<FilesMatch "^(\.user\.ini|.*\.(json|md|log|tmp))$">
+  Require all denied
+</FilesMatch>
+</IfModule>
